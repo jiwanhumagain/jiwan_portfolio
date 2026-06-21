@@ -19,18 +19,18 @@ const CARDS = [
     subtitle: 'Next.js & TypeScript',
     description: 'Modern, SEO-optimized web applications and SaaS platforms built for performance, scalability, and excellent UX.',
   },
-  {
-    emoji: '🚀',
-    title: 'Product Building',
-    subtitle: 'SaaS & Startups',
-    description: 'End-to-end product development from concept to launch — architecture, development, and growth strategy.',
-  },
-  {
-    emoji: '💼',
-    title: 'Entrepreneurship',
-    subtitle: 'Humain Studios',
-    description: 'Founder of Humain Studios, building and scaling digital products that solve real-world problems for real users.',
-  },
+  // {
+  //   emoji: '🚀',
+  //   title: 'Product Building',
+  //   subtitle: 'SaaS & Startups',
+  //   description: 'End-to-end product development from concept to launch — architecture, development, and growth strategy.',
+  // },
+  // {
+  //   emoji: '💼',
+  //   title: 'Entrepreneurship',
+  //   subtitle: 'Humain Studios',
+  //   description: 'Founder of Humain Studios, building and scaling digital products that solve real-world problems for real users.',
+  // },
 ];
 
 export function About() {
@@ -45,8 +45,13 @@ export function About() {
             <SectionHeader
               align="left"
               eyebrow="About Me"
-              title={<>Engineer, Founder, <span className="gradient-text">Product Builder</span></>}
-              description="I started programming out of curiosity and never looked back. What began as side projects grew into a craft — building Flutter apps for clients worldwide, scaling to full-stack web, and eventually founding Humain Studios to bring it all together under one roof."
+              // title={<>Engineer, Founder, <span className="gradient-text">Product Builder</span></>}
+              title={<>Engineer, <span className="gradient-text">Product Builder</span></>}
+
+              // description="I started programming out of curiosity and never looked back. What began as side projects grew into a craft — building Flutter apps for clients worldwide, scaling to full-stack web, and eventually founding Humain Studios to bring it all together under one roof."
+
+              description="I started programming out of curiosity and never looked back. What began as side projects grew into a craft — building Flutter apps for clients worldwide."
+
             />
 
             <motion.p
@@ -56,10 +61,10 @@ export function About() {
               transition={{ delay: 0.2, duration: 0.5 }}
               className="mt-5 text-sm leading-relaxed text-muted-foreground"
             >
-              Based in Nepal, I work with founders, startups, and product teams globally to build
+              {/* Based in Nepal, I work with founders, startups, and product teams globally to build
               software that's not just technically excellent but genuinely moves the needle for their
               business. From a simple MVP to a production SaaS with thousands of users — I've been
-              through the full journey.
+              through the full journey. */}
             </motion.p>
 
             <motion.div

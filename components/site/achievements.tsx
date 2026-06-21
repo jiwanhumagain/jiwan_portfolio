@@ -6,10 +6,10 @@ import { Rocket, Download, Users, Star } from 'lucide-react';
 import { SectionHeader } from '@/components/site/section-header';
 
 const METRICS = [
-  { icon: Rocket, label: 'Projects Launched', value: 60, suffix: '+', color: 'text-blue-500 bg-blue-500/10' },
-  { icon: Download, label: 'App Downloads', value: 120, suffix: 'K+', color: 'text-violet-500 bg-violet-500/10' },
-  { icon: Users, label: 'Happy Clients', value: 35, suffix: '+', color: 'text-emerald-500 bg-emerald-500/10' },
-  { icon: Star, label: 'Average Rating', value: 4.9, suffix: '', color: 'text-amber-500 bg-amber-500/10' },
+  { icon: Rocket, label: 'Projects Launched', value: 6, suffix: '+', color: 'text-blue-500 bg-blue-500/10' },
+  { icon: Download, label: 'App Downloads', value: 5, suffix: 'K+', color: 'text-violet-500 bg-violet-500/10' },
+  // { icon: Users, label: 'Happy Clients', value: 35, suffix: '+', color: 'text-emerald-500 bg-emerald-500/10' },
+  // { icon: Star, label: 'Average Rating', value: 4.9, suffix: '', color: 'text-amber-500 bg-amber-500/10' },
 ];
 
 function AnimatedCounter({ value, suffix, inView }: { value: number; suffix: string; inView: boolean }) {
@@ -48,7 +48,7 @@ export function Achievements() {
           title={<>Numbers that <span className="gradient-text">tell the story</span></>}
           description="Real metrics behind the products shipped and the people served."
         />
-        <div className="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-2">
           {METRICS.map((m, i) => (
             <motion.div
               key={m.label}
