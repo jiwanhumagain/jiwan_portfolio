@@ -9,7 +9,9 @@ import { SectionHeader } from '@/components/site/section-header';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 
-const FILTERS = ['All', 'Mobile', 'Web', 'SaaS'];
+// const FILTERS = ['All', 'Mobile', 'Web', 'SaaS'];
+const FILTERS = [ 'Mobile'];
+
 
 export function Projects({ data }: { data: Project[] }) {
   const [filter, setFilter] = useState('All');

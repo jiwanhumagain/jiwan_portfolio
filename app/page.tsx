@@ -40,7 +40,7 @@ export default async function Home() {
   return (
     <>
       <Hero />
-      <Clients />
+      {/* <Clients /> */}
       <About />
       <Achievements />
       <Projects data={projects} />

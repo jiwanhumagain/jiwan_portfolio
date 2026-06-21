@@ -9,8 +9,8 @@ import { Button } from '@/components/ui/button';
 const ROLES = [
   'Flutter Developer',
   'Full Stack Engineer',
-  'SaaS Builder',
-  'Startup Founder',
+  // 'SaaS Builder',
+  // 'Startup Founder',
   'Mobile App Specialist',
   'Web Developer',
 ];
@@ -20,9 +20,9 @@ const TECH_CHIPS = [
   { label: 'Next.js', color: 'from-slate-500/20 to-slate-600/20 border-slate-500/30', delay: 0.8 },
   { label: 'TypeScript', color: 'from-blue-600/20 to-blue-700/20 border-blue-600/30', delay: 1.6 },
   { label: 'Node.js', color: 'from-green-500/20 to-emerald-500/20 border-green-500/30', delay: 1.2 },
-  { label: 'PostgreSQL', color: 'from-indigo-500/20 to-blue-500/20 border-indigo-500/30', delay: 0.4 },
+  { label: 'MySQL', color: 'from-indigo-500/20 to-blue-500/20 border-indigo-500/30', delay: 0.4 },
   { label: 'Dart', color: 'from-cyan-500/20 to-teal-500/20 border-cyan-500/30', delay: 2.0 },
-  { label: 'Supabase', color: 'from-emerald-500/20 to-green-500/20 border-emerald-500/30', delay: 1.4 },
+  { label: 'Firebase', color: 'from-emerald-500/20 to-green-500/20 border-emerald-500/30', delay: 1.4 },
   { label: 'Tailwind', color: 'from-sky-500/20 to-cyan-500/20 border-sky-500/30', delay: 0.6 },
 ];
 
@@ -55,10 +55,10 @@ function useTypingEffect(words: string[], speed = 80, pause = 2000) {
 }
 
 const STATS = [
-  { value: '7+', label: 'Years Experience' },
-  { value: '60+', label: 'Projects Delivered' },
-  { value: '35+', label: 'Happy Clients' },
-  { value: '18', label: 'Apps Published' },
+  { value: '3+', label: 'Years Experience' },
+  // { value: '5+', label: 'Projects Delivered' },
+  // { value: '35+', label: 'Happy Clients' },
+  { value: '6', label: 'Apps Published' },
 ];
 
 export function Hero() {
@@ -126,9 +126,11 @@ export function Hero() {
                 transition={{ duration: 0.5, delay: 0.3 }}
                 className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg"
               >
-                Building Digital Products That Solve Real Problems. I design and develop scalable
-                mobile apps, web applications, SaaS platforms, and digital experiences that help
-                businesses grow and users succeed.
+                Diligent and passionate Flutter developer with hands-on experience building and publishing cross-platform mobile
+                apps for both Android and iOS. Skilled in state management, local storage, notifications, background tasks, and
+                Firebase-based backend services. I strive to build clean, user-centric applications with smooth UI/UX, strong
+                performance, and maintainable architecture. My entrepreneurial mindset motivates continuous learning,
+                innovation, and building impactful digital products.
               </motion.p>
 
               {/* CTAs */}
@@ -157,10 +159,10 @@ export function Hero() {
                 className="mt-8 flex items-center gap-3"
               >
                 {[
-                  { icon: Github, href: 'https://github.com', label: 'GitHub' },
-                  { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-                  { icon: Twitter, href: 'https://x.com', label: 'X' },
-                  { icon: Mail, href: 'mailto:hello@humainstudios.com', label: 'Email' },
+                  { icon: Github, href: 'https://github.com/jiwanhumagain', label: 'GitHub' },
+                  { icon: Linkedin, href: 'https://www.linkedin.com/in/jiwan-humagain-89aa8b205/', label: 'LinkedIn' },
+                  // { icon: Twitter, href: 'https://x.com', label: 'X' },
+                  { icon: Mail, href: 'mailto:jeevanhumagain@gmail.com', label: 'Email' },
                 ].map(({ icon: Icon, href, label }) => (
                   <a
                     key={label}
@@ -211,7 +213,8 @@ export function Hero() {
                 <div className="relative overflow-hidden rounded-[2.5rem] gradient-border shadow-2xl">
                   <div className="aspect-[4/5] overflow-hidden rounded-[2.5rem]">
                     <img
-                      src="https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg?auto=compress&cs=tinysrgb&w=900"
+                      // src="https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg?auto=compress&cs=tinysrgb&w=900"
+                      src='/hero.png'
                       alt="Jiwan Humagain"
                       className="h-full w-full object-cover"
                     />
@@ -221,7 +224,7 @@ export function Hero() {
                   {/* Name tag */}
                   <div className="absolute bottom-4 left-4 right-4 rounded-2xl glass-strong p-3">
                     <p className="font-display text-sm font-bold">Jiwan Humagain</p>
-                    <p className="text-xs text-muted-foreground">Founder, Humain Studios · Nepal</p>
+                    {/* <p className="text-xs text-muted-foreground">Founder, Humain Studios · Nepal</p> */}
                   </div>
                 </div>
 
